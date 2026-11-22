@@ -1,0 +1,6 @@
+data/
+results/
+results_fake/
+__pycache__/
+.vscode/
+.DS_Store
