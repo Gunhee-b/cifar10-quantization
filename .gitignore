@@ -4,3 +4,5 @@ results_fake/
 __pycache__/
 .vscode/
 .DS_Store
+figures_test/
+figs_fake/
